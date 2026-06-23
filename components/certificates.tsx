@@ -11,33 +11,45 @@ export function Certificates() {
     {
       id: 1,
       title: 'Business Consulting Excellence',
-      image: '/cert-1.png',
+      image: '/WhatsApp Image 2026-06-15 at 10.59.10.jpeg',
       year: '2023'
     },
     {
       id: 2,
       title: 'Educational Leadership',
-      image: '/cert-2.png',
+      image: '/WhatsApp Image 2026-06-15 at 11.05.42.jpeg',
       year: '2023'
     },
     {
       id: 3,
       title: 'International Consulting Specialist',
-      image: '/cert-3.png',
+      image: '/WhatsApp Image 2026-06-15 at 11.06.34.jpeg',
       year: '2022'
     },
     {
       id: 4,
       title: 'Strategic Management Certification',
-      image: '/cert-4.png',
+      image: '/WhatsApp Image 2026-06-15 at 11.06.53.jpeg',
       year: '2022'
     },
     {
       id: 5,
       title: 'Organizational Development',
-      image: '/cert-5.png',
+      image: '/WhatsApp Image 2026-06-15 at 11.11.06.jpeg',
       year: '2021'
-    }
+    },
+    {
+      id: 6,
+      title: 'Organizational Development',
+      image: '/WhatsApp Image 2026-06-15 at 15.37.28.jpeg',
+      year: '2021'
+    },
+    {
+      id: 7,
+      title: 'Organizational Development',
+      image: '/WhatsApp Image 2026-06-15 at 15.39.00.jpeg',
+      year: '2021'
+    }    
   ];
 
   return (

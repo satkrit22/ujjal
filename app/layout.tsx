@@ -10,26 +10,9 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Ujjal Dahal | Consulting & Education Services',
+  title: 'Ujjal Dahal ',
   description: 'Professional consultant at Educlid Consulting Services. Expert in educational consulting with certifications, video content, and proven track record.',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+  
 }
 
 export const viewport: Viewport = {
